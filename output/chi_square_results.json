@@ -1,0 +1,12 @@
+{
+    "metric_name": "converted",
+    "control_conversions": 8502,
+    "control_total": 44700,
+    "treatment_conversions": 8279,
+    "treatment_total": 45489,
+    "control_conversion_rate": 0.19020134228187918,
+    "treatment_conversion_rate": 0.18200004396667327,
+    "p_value": 0.0016005742679058301,
+    "chi2_statistic": 9.959086799559167,
+    "is_significant": true
+}

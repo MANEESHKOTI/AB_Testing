@@ -1,0 +1,11 @@
+{
+    "metric_name": "revenue",
+    "control_mean_revenue": 165.96247941660786,
+    "treatment_mean_revenue": 165.6498369368281,
+    "t_statistic": 0.04822623864191983,
+    "p_value": 0.9615368736712436,
+    "confidence_interval_low": -1.6474628981362767,
+    "confidence_interval_high": 2.2727478576957845,
+    "cohens_d": 0.0007366565987386724,
+    "is_significant": false
+}

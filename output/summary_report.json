@@ -1,0 +1,19 @@
+{
+    "experiment_summary": {
+        "categorical_metric": {
+            "metric_name": "converted",
+            "is_significant": true,
+            "p_value": 0.0016005742679058301,
+            "observed_effect": 0.008201298315205913
+        },
+        "continuous_metric": {
+            "metric_name": "revenue",
+            "is_significant": false,
+            "p_value": 0.9615368736712436,
+            "observed_effect": 0.312642479779754
+        }
+    },
+    "srm_check_passed": false,
+    "recommendation": "abandon",
+    "justification": "Sample Ratio Mismatch detected. Data validity is compromised."
+}
